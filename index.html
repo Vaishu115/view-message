@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Message For You ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #ff4d6d;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff4d6d;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #e63956;
+}
+
+#prankMessage {
+    display: none;
+    font-size: 26px;
+    color: #444;
+    margin-top: 20px;
+}
+
+.emoji {
+    font-size: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Click here for a Surprise 😍</h1>
+    <button onclick="showPrank()">Open Message</button>
+
+    <div id="prankMessage">
+        <p class="emoji">😂😂😂</p>
+        <p>Got you!!!</p>
+        <p>Happy April Fool My Love ❤️</p>
+        <p>I Love You So Much 😘</p>
+    </div>
+</div>
+
+<script>
+function showPrank() {
+    document.getElementById("prankMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
